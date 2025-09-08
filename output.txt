@@ -8,3 +8,59 @@ Timestamp:25-09-07 16:45:43
 
 Southeast Asia has an estimated population of over 680 million people as of 2023. Major countries include Indonesia, Thailand, Vietnam, the Philippines, and Malaysia.
 
+---Research Output---
+Timestamp:25-09-08 10:54:26
+
+Apache Spark is an open-source cluster computing framework designed for real-time data processing. Written in Scala, it provides APIs in Python, Scala, Java, and R. Its key feature is in-memory cluster computing, enabling faster data processing by utilizing RAM. This allows Apache Spark to process large datasets in parallel across clusters of computers, making it a powerful tool for big data applications.
+
+---Research Output---
+Timestamp:25-09-08 11:00:09
+
+FastAPI is a high-performance web framework for building HTTP-based services. It is based on standard Python type hints and is intended to be easy to use and intuitive. FastAPI is designed to help developers create APIs quickly and efficiently while ensuring high performance and minimal bugs. It supports asynchronous programming and automatic generation of documentation.
+
+
+
+---Research Output---
+Timestamp: 25-09-08 11:25:09
+
+Topic: FastAPI
+
+Summary (English):
+FastAPI is a modern web framework for building APIs with Python 3.6+ based on standard Python type hints. The key features of FastAPI include: automatic generation of OpenAPI and JSON Schema documentation, high performance (comparable to Node.js and Go), and fast to learn and use, due to its intuitive design and execution.
+
+Summary (Bengali):
+ফাস্টএপিআই হল আধুনিক একটি ওয়েব ফ্রেমওয়ার্ক যা স্ট্যান্ডার্ড পাইটন টাইপ হিন্টের উপর ভিত্তি করে পাইথন ৩.৬+ দিয়ে API তৈরি করতে ব্যবহৃত হয়। ফাস্টএপিআইয়ের মূল বৈশিষ্ট্যগুলির মধ্যে রয়েছে: ওপেনএপিআই এবং JSON স্কিমা নথির স্বয়ংক্রিয় উত্পাদন, উচ্চ কর্মক্ষমতা (নোড.জেএস এবং গো-এর তুলনামূলক), এবং এর সহজ ডিজাইন এবং বাস্তবায়নের কারণে এটি শেখা এবং ব্যবহার করা দ্রুত।
+
+Sources: Wikipedia: FastAPI
+Tools Used: wikipedia, save_text_to_file
+
+
+---Research Output---
+Timestamp: 25-09-08 11:31:53
+
+Topic: Java Programming Language
+
+Summary (English):
+Java is a high-level, class-based, object-oriented programming language designed to have as few implementation dependencies as possible. It enables developers to write code that runs on any platform with a Java Virtual Machine (JVM). Java is popular for client-server web applications, boasting around 9 million developers. Its features include being object-oriented, platform-independent, robust and secure, multithreaded, and having a rich API that supports various programming tasks.
+
+Summary (Bengali):
+জাভা একটি উচ্চ স্তরের, শ্রেণী-ভিত্তিক, বস্তু-ভিত্তিক প্রোগ্রামিং ভাষা যা সম্ভবত যত কম বাস্তবায়ন নির্ভরতা আছে তেমনভাবেই ডিজাইন করা হয়েছে। এটি ডেভেলপারদের জাভা ভার্চুয়াল মেশিন (JVM) সহ যে কোনও প্ল্যাটফর্মে রান করে এমন কোড লেখার অনুমতি দেয়। ক্লায়েন্ট-সার্ভার ওয়েব অ্যাপ্লিকেশনগুলির জন্য জাভা জনপ্রিয়, এবং প্রায় 9 মিলিয়ন ডেভেলপার রয়েছে। এর বৈশিষ্ট্যগুলির মধ্যে রয়েছে বস্তু-ভিত্তিক হওয়া, প্ল্যাটফর্ম-স্বাধীনতা, দৃঢ় এবং নিরাপদ হওয়া, মাল্টিথ্রেডেড হওয়া এবং বিভিন্ন প্রোগ্রামিং কাজ সমর্থন করার জন্য একটি সমৃদ্ধ API রয়েছে।
+
+Sources: Wikipedia: Java (programming language)
+Tools Used: wikipedia, save_text_to_file
+
+
+---Research Output---
+Timestamp: 25-09-08 11:44:36
+
+Topic: Retrieval-Augmented Generation (RAG)
+
+Summary (English):
+Retrieval-Augmented Generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information. It enhances the model's ability to provide accurate and relevant answers by accessing additional data sources during generation.
+
+Summary (Bengali):
+রিট্রিভাল-অগমেন্টেড জেনারেশন (RAG) একটি কৌশল যা বৃহৎ ভাষার মডেলগুলি (LLMs) নতুন তথ্য পুনরুদ্ধার এবং তা অন্তর্ভুক্ত করতে সক্ষম করে। এটি জেনারেশনের সময় অতিরিক্ত ডেটা উত্সগুলিতে অ্যাক্সেস করে মডেলের সঠিক এবং প্রাসঙ্গিক উত্তর প্রদান করার ক্ষমতাকে বাড়িয়ে তোলে।
+
+Sources: https://www.merriam-webster.com/dictionary/rag
+Tools Used: wikipedia, search, save_text_to_file
+

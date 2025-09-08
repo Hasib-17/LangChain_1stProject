@@ -2,10 +2,24 @@ from langchain.tools import Tool
 from langchain_community.tools import WikipediaQueryRun, DuckDuckGoSearchRun
 from langchain_community.utilities import WikipediaAPIWrapper
 from datetime import datetime
+import json
 
 def save_to_txt(data: str, filename: str="output.txt"):
+    if isinstance(data, str):
+        try:
+            data = json.loads(data)
+        except Exception:
+            data = {"raw": data}
     timestamp=datetime.now().strftime("%y-%m-%d %H:%M:%S")
-    formatted_text=f"---Research Output---\nTimestamp:{timestamp}\n\n{data}\n\n"
+    formatted_text = (
+        f"---Research Output---\n"
+        f"Timestamp: {timestamp}\n\n"
+        f"Topic: {data.get('topic')}\n\n"
+        f"Summary (English):\n{data.get('summary_en')}\n\n"
+        f"Summary (Bengali):\n{data.get('summary_bn')}\n\n"
+        f"Sources: {', '.join(data.get('source', [])) if isinstance(data.get('source'), list) else data.get('source')}\n"
+        f"Tools Used: {', '.join(data.get('tools_used', [])) if isinstance(data.get('tools_used'), list) else data.get('tools_used')}\n\n"
+    )
 
     with open(filename, "a", encoding="utf-8") as f:
         f.write(formatted_text)
